@@ -84,7 +84,7 @@ nav_order: 9
 
 <h2>Master's Students</h2>
 
-<div style="display: flex; flex-wrap: wrap; gap: 100px; width: 740px;">
+<div style="display: flex; flex-wrap: wrap; row-gap: 20px; column-gap: 100px; width: 740px;">
 
   <div style="text-align: center; width: 180px;">
     <img src="/assets/img/WYX.jpg"
