@@ -84,7 +84,7 @@ nav_order: 9
 
 <h2>Master's Students</h2>
 
-<div style="display: flex; flex-wrap: wrap; gap: 100px;">
+<div style="display: flex; flex-wrap: wrap; gap: 100px; width: 740px;">
 
   <div style="text-align: center; width: 180px;">
     <img src="/assets/img/WYX.jpg"
@@ -118,7 +118,7 @@ nav_order: 9
       Joined in 2026
     </p>
   </div>
-<br>
+
 
   <div style="text-align: center; width: 180px;">
     <img src="/assets/img/ZYY.jpg"
