@@ -118,7 +118,18 @@ nav_order: 9
       Joined in 2026
     </p>
   </div>
+<br>
 
+  <div style="text-align: center; width: 180px;">
+    <img src="/assets/img/ZYY.jpg"
+         style="width: 180px; height: 240px; object-fit: cover; border-radius: 12px;"
+         alt="Yangyang Zhang">
+
+    <p>
+      <strong>Yangyang Zhang</strong><br>
+      Joined in 2026
+    </p>
+  </div>
 </div>
 
 <!--
