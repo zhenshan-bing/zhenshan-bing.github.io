@@ -1,3 +1,4 @@
+
 ---
 layout: page
 permalink: /people/
@@ -10,6 +11,7 @@ nav_order: 9
 <h2>Faculty</h2>
 
 <div style="display: flex; flex-wrap: wrap; gap: 100px;">
+
   <div style="text-align: center; width: 180px;">
     <img src="/assets/img/BZS.jpg"
          style="width: 180px; height: 240px; object-fit: cover; border-radius: 12px;"
@@ -28,15 +30,9 @@ nav_order: 9
       <a href="mailto:bing@nju.edu.cn">
         <i class="fas fa-envelope"></i>
       </a>
-
-      <!--
-      &nbsp;
-      <a href="https://twitter.com/xxx">
-        <i class="fab fa-twitter"></i>
-      </a>
-      -->
     </p>
   </div>
+
 </div>
 
 
@@ -63,11 +59,10 @@ nav_order: 9
     <p>
       <strong>Chenglong Guo</strong><br>
       Joined in 2026
-
     </p>
   </div>
 
-    <div style="text-align: center; width: 180px;">
+  <div style="text-align: center; width: 180px;">
     <img src="/assets/img/LXY.jpg"
          style="width: 180px; height: 240px; object-fit: cover; border-radius: 12px;"
          alt="Xuanyu Lai">
@@ -84,7 +79,13 @@ nav_order: 9
 
 <h2>Master's Students</h2>
 
-<div style="display: flex; flex-wrap: wrap; gap: 100px;">
+<div style="
+  display: grid;
+  grid-template-columns: repeat(3, 180px);
+  column-gap: 100px;
+  row-gap: 20px;
+  justify-content: start;
+">
 
   <div style="text-align: center; width: 180px;">
     <img src="/assets/img/WYX.jpg"
@@ -97,7 +98,7 @@ nav_order: 9
     </p>
   </div>
 
-    <div style="text-align: center; width: 180px;">
+  <div style="text-align: center; width: 180px;">
     <img src="/assets/img/JHR.jpg"
          style="width: 180px; height: 240px; object-fit: cover; border-radius: 12px;"
          alt="Haorui Jia">
@@ -118,7 +119,6 @@ nav_order: 9
       Joined in 2026
     </p>
   </div>
-<br>
 
   <div style="text-align: center; width: 180px;">
     <img src="/assets/img/ZYY.jpg"
@@ -130,6 +130,7 @@ nav_order: 9
       Joined in 2026
     </p>
   </div>
+
 </div>
 
 <!--
@@ -137,12 +138,12 @@ nav_order: 9
 
 <div style="text-align: center; width: 180px;">
   <img src="/assets/img/XXX.jpg"
-       style="width: 180px; height: 220px; object-fit: cover; border-radius: 12px;"
+       style="width: 180px; height: 240px; object-fit: cover; border-radius: 12px;"
        alt="Name">
 
   <p>
     <strong>Name</strong><br>
-    Class of 20XX
+    Joined in 20XX
   </p>
 </div>
 -->
